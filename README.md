@@ -1,12 +1,12 @@
-Job Listings Scraper
+#Job Listings Scraper
 
 A Python web scraping project that collects job listings from the Fake Python Jobs website and exports the data to a CSV file for further analysis.
 
-Overview
+#Overview
 
 This project uses Requests, BeautifulSoup, and Pandas to scrape job listings from the Real Python Fake Jobs website. The scraper extracts relevant information from each posting and stores it in a structured CSV format.
 
-Features
+#Features
 Scrapes all available job listings
 Extracts:
 Job Title
@@ -17,20 +17,22 @@ Application Link
 Saves data to a CSV file
 Clean and beginner-friendly code
 Easy to extend with additional filtering and analysis
-Technologies Used
+
+#Technologies Used
 Python 3
 Requests
 BeautifulSoup4
 Pandas
-Project Structure
+
+#Project Structure
 job-listings-scraper/
 │
 ├── scraper.py
 ├── job_listings.csv
 ├── requirements.txt
 └── README.md
-Learning Outcomes
 
+#Learning Outcomes
 Through this project, I gained hands-on experience with:
 
 Sending HTTP requests using Requests
@@ -41,9 +43,8 @@ Exporting data for analysis and reporting
 Data Source
 
 Fake Python Jobs Website:
-
 https://realpython.github.io/fake-jobs/
 
-License
+#License
 
 This project is intended for educational purposes and portfolio development.
